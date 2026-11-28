@@ -12,9 +12,13 @@
       "cover": "jinyue.jpg"
     },
     "大驱逐时代": {
+      "epigraph": "暮投石壕村，有吏夜捉人。",
+      "epigraphSource": "杜甫《石壕吏》",
       "cover": "deportation.jpg"
     },
     "拙作": {
+      "epigraph": "文章千古事，得失寸心知。",
+      "epigraphSource": "杜甫《偶题》",
       "cover": "zhuozuo.jpg"
     }
   }
