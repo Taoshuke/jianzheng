@@ -290,7 +290,7 @@ function layout({ title, description = "", url, main, bodyClass = "", cover = "/
       </ul></section>
     </div>
     <div class="footer-base">
-      <p><a href="https://heibox.cc">黑盒之美<span aria-hidden="true"> ↗</span></a><span>更新于 ${BUILD_DATE}</span><span>表情图 <a href="https://github.com/jdecked/twemoji">Twemoji</a> CC-BY 4.0</span></p>
+      <p><span>更新于 ${BUILD_DATE}</span><span>表情图 <a href="https://github.com/jdecked/twemoji">Twemoji</a> CC-BY 4.0</span></p>
       <a class="to-top" href="#">回到顶部</a>
     </div>
   </div>

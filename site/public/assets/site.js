@@ -1,5 +1,4 @@
 (function () {
-  // 字号三档，与 heibox.cc 用同一个 localStorage 键，读者在两站的习惯一致
   var SCALES = [0.86, 0.95, 1.06];
   var NAMES = ["小", "中", "大"];
   var dock = document.querySelector(".fs-dock");

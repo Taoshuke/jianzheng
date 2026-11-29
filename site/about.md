@@ -34,7 +34,3 @@
 ## 源文件
 
 本站全部文字以 Markdown 文件存放在 GitHub 仓库 [Taoshuke/jianzheng](https://github.com/Taoshuke/jianzheng)，网页由仓库自动生成。想下载全部文字或查看修改记录，可以到仓库里看。
-
-## 博客
-
-[黑盒之美](https://heibox.cc)，这里的部分内容也会在博客上发表。

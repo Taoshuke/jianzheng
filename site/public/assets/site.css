@@ -1,5 +1,4 @@
 /* 照古照今 · zgzj.heibox.cc
-   底色、强调红、Space Mono 和深色模式取自 heibox.cc，表明是同一家；
    版式按编辑型长文刊物来做：衬线标题、等宽小字作栏目标签、专辑作为一等公民、大量留白。 */
 
 @font-face { font-family: "Space Mono"; font-weight: 400; font-display: swap; src: url("/assets/fonts/space-mono-400.woff2") format("woff2"); }
@@ -348,7 +347,7 @@ a.next-up:hover .next-title { color: var(--accent); }
 .to-top { color: var(--text-2); }
 
 /* ========== 字号与回到顶部 ==========
-   照 heibox.cc 的字号钮：右下角一颗 32px 小圆钮，单色线条图标，点开就地向左伸出「小 A · 档位 · 大 A」。
+   右下角一颗 32px 小圆钮，单色线条图标，点开就地向左伸出「小 A · 档位 · 大 A」。
    回到顶部用同样的尺寸和边框，叠在字号钮正上方。往下读正文时两颗一起淡出让开，往回翻或到页尾再出现 */
 .fs-dock, .to-top-btn { position: fixed; right: 24px; z-index: 90; height: 32px; border: 1px solid var(--rule-strong); background: var(--surface); box-shadow: 0 2px 8px -4px rgba(0,0,0,0.25); color: var(--text-3); transition: opacity 0.25s, transform 0.25s, color 0.15s; }
 .fs-dock { bottom: 24px; display: flex; align-items: center; border-radius: 16px; }
